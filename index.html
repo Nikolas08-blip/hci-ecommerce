@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kicks - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-flex">
+      <div class="logo"><h2><a href="index.html">KICKS</a></h2></div>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+       <nav id="nav-links" class="nav-links">
+        <a href="products.html?category=all" class="nav-link" onclick="event.preventDefault(); setCategory('all')">All</a>
+        <a href="products.html?category=Men" class="nav-link" onclick="event.preventDefault(); setCategory('Men')">Men</a>
+        <a href="products.html?category=Women" class="nav-link" onclick="event.preventDefault(); setCategory('Women')">Women</a>
+        <a href="products.html?category=Kids" class="nav-link" onclick="event.preventDefault(); setCategory('Kids')">Kids</a>
+        <a href="cart.html">Cart <span class="cart-count">(0)</span></a>
+        <a href="login.html" id="auth-link">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="text-align: center; padding: 4rem 0;">
+    <h1>Step Into Comfort</h1>
+    <p>Premium footwear for everyone.</p>
+    <br>
+    <div class="grid" style="grid-template-columns: repeat(3, 1fr);">
+      <div class="product-card">
+        <h2>Men</h2>
+        <a href="products.html?category=Men" class="btn btn-primary">Shop Men</a>
+      </div>
+      <div class="product-card">
+        <h2>Women</h2>
+        <a href="products.html?category=Women" class="btn btn-primary">Shop Women</a>
+      </div>
+      <div class="product-card">
+        <h2>Kids</h2>
+        <a href="products.html?category=Kids" class="btn btn-primary">Shop Kids</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container" style="margin-top: 50px; padding: 20px 0; border-top: 1px solid #eee;">
+    <p>&copy; 2025 Kicks App.</p>
+  </footer>
+
+  <div id="toast"></div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
